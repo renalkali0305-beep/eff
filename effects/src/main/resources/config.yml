@@ -1,0 +1,25 @@
+# цены в яичках
+prices:
+  EXPLOSION: 25
+  DISMEMBER: 35
+  BURN: 35
+  STAKE: 40
+  TORNADO: 33
+  ANVIL: 47
+  ANGEL: 55
+  METEOR: 45
+  BLACK_HOLE: 45
+  UFO: 50
+color-price: 10
+
+# чат для игроков с цветным ником
+chat-enabled: true
+chat-format: "<name><gray>: <white><message>"
+
+# шляпы
+hat-price: 30
+hat-height: -0.17
+hats-visible-to-self: true
+# шляпы как шлем: броня (у железного 2) и уровень скрытой «Защиты»
+hat-armor: 2
+hat-protection: 4

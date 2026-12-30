@@ -1,0 +1,20 @@
+name: TeamSystem
+version: 1.3.0
+main: ru.server.teamsystem.TeamSystem
+api-version: '1.21'
+author: ServerOwner
+description: Player teams with invites, team chat and member GUI.
+commands:
+  quest:
+    description: Награды клана
+  team:
+    description: Team management
+    usage: /team
+    aliases: [t]
+  delete:
+    description: Delete your team
+    usage: /delete
+permissions:
+  teamsystem.admin:
+    description: Admin permission to manage teams
+    default: op
